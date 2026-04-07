@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects Portfolio | Mnange General Stores</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>tailwind.config={theme:{extend:{colors:{navy:{900:'#0A192F',800:'#0d213f',700:'#112240'},teal:{DEFAULT:'#17C9A8',dark:'#13b596'}},fontFamily:{sans:['Inter'],display:['Outfit']}}}};</script>
+    <style>body { font-family: 'Inter', sans-serif; background-color: #F8FAFC; color: #1E293B; } .font-display { font-family: 'Outfit', sans-serif; } .nav-link { position: relative; font-weight: 500; transition: 0.3s; } .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -4px; left: 0; background-color: #17C9A8; transition: 0.3s; } .nav-link:hover::after, .nav-link.active::after { width: 100%; } .reveal { opacity: 0; transform: translateY(30px); transition: 0.8s ease-out; } .reveal.active { opacity: 1; transform: translateY(0); } .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); transition: 0.3s; } .float-btn { position: fixed; bottom: 30px; z-index: 99; transition: 0.3s; } .float-btn:hover { transform: scale(1.1); }</style>
+</head>
+<body class="antialiased pt-20 flex flex-col min-h-screen">
+    <nav class="fixed top-0 w-full bg-navy-900/95 backdrop-blur-md z-50 shadow-lg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3"><div class="bg-white p-1 rounded"><img src="assets/MNANGE-OFFICIAL-LOGO.png" alt="Logo" class="h-10 w-auto"></div><div><h1 class="font-display font-bold text-xl leading-none">Mnange General Store</h1><span class="text-[10px] text-teal tracking-widest uppercase">Since 1992</span></div></a>
+            <div class="hidden lg:flex items-center gap-6 text-sm">
+                <a href="index.html" class="nav-link hover:text-teal">Home</a><a href="about.html" class="nav-link hover:text-teal">About Us</a><a href="services.html" class="nav-link hover:text-teal">Services</a><a href="projects.html" class="nav-link active hover:text-teal">Projects</a><a href="certifications.html" class="nav-link hover:text-teal">Certifications</a><a href="contact.html" class="nav-link hover:text-teal">Contact</a><a href="tel:+255762788246" class="font-bold text-teal"><i class="fas fa-phone mr-1"></i> +255 762 788 246</a><a href="contact.html" class="bg-teal text-navy-900 px-5 py-2 rounded-full font-bold hover:bg-teal-dark transition">Get Quote</a>
+            </div>
+            <button id="menu-btn" class="lg:hidden text-2xl text-white"><i class="fas fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="lg:hidden absolute top-20 left-0 w-full bg-navy-900 text-center flex flex-col gap-4 py-6 hidden shadow-xl border-t border-navy-800">
+            <a href="index.html" class="nav-link block text-white">Home</a><a href="about.html" class="nav-link block text-white">About Us</a><a href="services.html" class="nav-link block text-white">Services</a><a href="projects.html" class="nav-link block text-teal">Projects</a><a href="certifications.html" class="nav-link block text-white">Certifications</a><a href="contact.html" class="nav-link block text-white">Contact</a><a href="contact.html" class="bg-teal text-navy-900 mx-10 py-3 rounded-full font-bold mt-2">Get Quote</a>
+        </div>
+    </nav>
+    <main class="flex-grow pb-24">
+        <div class="bg-navy-900 pt-24 pb-16 text-center text-white border-b-4 border-teal"><h1 class="text-5xl font-display font-bold reveal">Featured Portfolio</h1><p class="text-gray-300 mt-4 text-lg">Delivering world-class infrastructure.</p></div>
+        
+        <div class="max-w-7xl mx-auto px-6 mt-12 mb-10 text-center reveal">
+            <button class="fbtn bg-teal text-navy-900 font-bold px-6 py-2 rounded-full mx-1 shadow transition" onclick="filter('all')">All Shows</button>
+            <button class="fbtn bg-white text-gray-700 font-bold px-6 py-2 rounded-full mx-1 border shadow-sm hover:bg-gray-50 transition" onclick="filter('civil')">Civil Engineering</button>
+            <button class="fbtn bg-white text-gray-700 font-bold px-6 py-2 rounded-full mx-1 border shadow-sm hover:bg-gray-50 transition" onclick="filter('water')">Water Supply</button>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-3 gap-8 pb-10" id="projects-grid">
+            <div class="proj civil bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden card-hover cursor-pointer reveal" onclick="openModal('TARURA Sumbawanga', 'Periodic & Spot Maintenance + Composite Box Culvert. Ulinji–Mawenzusi & Kisiwani–Kingombe roads (2023)', 'assets/d3jfX.jpg')">
+                <img src="assets/d3jfX.jpg" class="w-full h-56 object-cover" alt="Ulinji Maintenance" loading="lazy"><div class="p-6"><p class="text-teal font-bold text-xs uppercase mb-2 tracking-wide">Civil Works / Tarura</p><h3 class="font-display font-bold text-navy-900 text-xl">Ulinji–Mawenzusi Roads</h3></div>
+            </div>
+            <div class="proj civil bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden card-hover cursor-pointer reveal" onclick="openModal('TARURA Sumbawanga', 'Periodic Maintenance Kaengesa–Sandulula (17 km). Road rehabilitation works (2023)', 'assets/BNVoo.jpg')">
+                <img src="assets/BNVoo.jpg" class="w-full h-56 object-cover" alt="Kaengesa Maintenance" loading="lazy"><div class="p-6"><p class="text-teal font-bold text-xs uppercase mb-2 tracking-wide">Civil Works / Tarura</p><h3 class="font-display font-bold text-navy-900 text-xl">Kaengesa Road (17 km)</h3></div>
+            </div>
+            
+            <!-- SWAPPED IMAGES HERE -->
+            <!-- Inyonga Bridge Project uses Mpembano Image (Eb91D.jpg) -->
+            <div class="proj civil bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden card-hover cursor-pointer reveal" onclick="openModal('TANROADS Katavi', 'Major Bridge Repair on Inyonga–Ilunde–Kasheto Road (R.566) (2023)', 'assets/Eb91D.jpg')">
+                <img src="assets/Eb91D.jpg" class="w-full h-56 object-cover" alt="Inyonga Bridge" loading="lazy"><div class="p-6"><p class="text-teal font-bold text-xs uppercase mb-2 tracking-wide">Bridge Repair / Tanroads</p><h3 class="font-display font-bold text-navy-900 text-xl">Inyonga Bridge</h3></div>
+            </div>
+            <!-- Mpembano Water Supply uses Inyonga Image (Ve46w.jpg) -->
+            <div class="proj water bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden card-hover cursor-pointer reveal" onclick="openModal('RUWASA Rukwa', 'Mpembano Water Supply Project. Building Tanks, Points & Pipelines (2024)', 'assets/Ve46w.jpg')">
+                <img src="assets/Ve46w.jpg" class="w-full h-56 object-cover" alt="Mpembano Water" loading="lazy"><div class="p-6"><p class="text-blue-500 font-bold text-xs uppercase mb-2 tracking-wide">Water Supply / Ruwasa</p><h3 class="font-display font-bold text-navy-900 text-xl">Mpembano Water Supply</h3></div>
+            </div>
+
+            <div class="proj civil bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden card-hover cursor-pointer reveal" onclick="openModal('TARURA Rukwa', 'Emergency Road Works on Mtowisa–Santaukia (2023)', 'assets/shfCV.jpg')">
+                <img src="assets/shfCV.jpg" class="w-full h-56 object-cover" alt="Mtowisa Emergency" loading="lazy"><div class="p-6"><p class="text-teal font-bold text-xs uppercase mb-2 tracking-wide">Emergency Works / Tarura</p><h3 class="font-display font-bold text-navy-900 text-xl">Mtowisa–Santaukia Emergency</h3></div>
+            </div>
+            <div class="proj civil bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden card-hover cursor-pointer reveal" onclick="openModal('TARURA Sumbawanga', 'Spot Improvement (5 km) + Box Culvert. Miangalua–Chombe–Kipeta Road (2024)', 'assets/4kuVk.jpg')">
+                <img src="assets/4kuVk.jpg" class="w-full h-56 object-cover" alt="Miangalua Improvement" loading="lazy"><div class="p-6"><p class="text-teal font-bold text-xs uppercase mb-2 tracking-wide">Spot Improvements / Tarura</p><h3 class="font-display font-bold text-navy-900 text-xl">Miangalua–Chombe Road</h3></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div id="projectModal" class="fixed inset-0 bg-navy-900/90 hidden z-[100] flex items-center justify-center p-4 backdrop-blur-sm opacity-0 transition-opacity duration-300">
+        <div class="bg-white rounded-2xl w-full max-w-3xl overflow-hidden relative shadow-2xl transform scale-95 transition-transform duration-300" id="modalBox">
+            <button onclick="closeModal()" class="absolute top-4 right-4 bg-white/20 hover:bg-white/50 backdrop-blur-md text-navy-900 w-10 h-10 rounded-full flex items-center justify-center font-bold text-xl z-10 transition"><i class="fas fa-times"></i></button>
+            <img id="m-img" src="" class="w-full h-72 object-cover">
+            <div class="p-8">
+                <p id="m-client" class="text-teal font-bold uppercase tracking-widest text-sm mb-2"></p>
+                <h3 id="m-title" class="text-3xl font-display font-bold text-navy-900 mb-4"></h3>
+                <p id="m-desc" class="text-gray-600 text-lg leading-relaxed mb-8"></p>
+                <a href="contact.html" class="bg-teal text-navy-900 px-8 py-3 rounded-full font-bold shadow hover:bg-teal-dark inline-block transition"><i class="fas fa-clipboard-list mr-2"></i> Request Similar Project Quote</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-navy-900 text-gray-300 pt-16 pb-8 border-t-4 border-teal mt-auto">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8 mb-10">
+            <div><a href="index.html" class="flex items-center gap-3 mb-6"><div class="bg-white p-1 rounded"><img src="assets/MNANGE-OFFICIAL-LOGO.png" alt="Logo" class="h-8 w-auto"></div><div><h2 class="font-display font-bold text-white leading-none">Mnange</h2><span class="text-[10px] text-teal tracking-widest uppercase">Since 1992</span></div></a><p class="text-sm leading-relaxed mb-6">Building Stronger Communities in Rukwa & Beyond.</p></div>
+            <div><h3 class="text-white font-display font-bold text-lg mb-6">Quick Links</h3><ul class="space-y-3 text-sm"><li><a href="index.html" class="hover:text-teal transition">Home</a></li><li><a href="about.html" class="hover:text-teal transition">About Us</a></li><li><a href="services.html" class="hover:text-teal transition">Services</a></li><li><a href="projects.html" class="hover:text-teal transition">Projects</a></li><li><a href="certifications.html" class="hover:text-teal transition">Certifications</a></li></ul></div>
+            <div><h3 class="text-white font-display font-bold text-lg mb-6">Contact Details</h3><ul class="space-y-4 text-sm"><li><i class="fas fa-map-marker-alt text-teal w-5"></i> Plot 30, Block 'J', Nyerere Road, Sumbawanga, Rukwa</li><li><i class="fas fa-phone-alt text-teal w-5"></i> <a href="tel:+255762788246" class="hover:text-white font-bold">+255 762 788 246</a></li><li><i class="fas fa-envelope text-teal w-5"></i> <a href="mailto:mnangegeneralstorecoltd@gmail.com" class="hover:text-white break-all">mnangegeneralstorecoltd@gmail.com</a></li></ul></div>
+            <div><h3 class="text-white font-display font-bold text-lg mb-6">Location</h3><iframe src="https://www.google.com/maps?q=Sumbawanga,+Rukwa,+Tanzania&output=embed" width="100%" height="150" class="border-0 rounded-lg shadow" loading="lazy" title="Map"></iframe></div>
+        </div>
+        <div class="border-t border-navy-800 max-w-7xl mx-auto px-6 pt-6 text-center text-sm text-gray-500">&copy; 2026 Mnange General Stores Company Limited. All rights reserved.</div>
+    </footer>
+    <a href="https://wa.me/255762788246?text=Hello%20Mnange%20General%20Stores,%20I%20would%20like%20a%20quote..." target="_blank" class="float-btn bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-xl right-8"><i class="fab fa-whatsapp"></i></a><button id="totop" class="float-btn bg-navy-700 text-white w-12 h-12 rounded-full flex items-center justify-center text-xl shadow-xl left-8 opacity-0 invisible"><i class="fas fa-arrow-up"></i></button>
+    <script>
+        document.getElementById('menu-btn').addEventListener('click', ()=>document.getElementById('mobile-menu').classList.toggle('hidden')); 
+        window.addEventListener('scroll', ()=>{ const b = document.getElementById('totop'); if(window.scrollY>300)b.classList.remove('opacity-0','invisible'); else b.classList.add('opacity-0','invisible'); }); 
+        document.getElementById('totop').addEventListener('click', ()=>window.scrollTo({top:0, behavior:'smooth'})); 
+        const observer = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('active');})); document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+        
+        function filter(c) {
+            document.querySelectorAll('.proj').forEach(p => p.style.display = (c==='all' || p.classList.contains(c)) ? 'block' : 'none');
+            document.querySelectorAll('.fbtn').forEach(b => {b.classList.remove('bg-teal','text-navy-900'); b.classList.add('bg-white','text-gray-700');});
+            event.target.classList.remove('bg-white','text-gray-700'); event.target.classList.add('bg-teal','text-navy-900');
+        }
+        
+        function openModal(client, desc, img) {
+            document.getElementById('m-client').innerText = client;
+            document.getElementById('m-title').innerText = event.currentTarget.querySelector('h3').innerText;
+            document.getElementById('m-desc').innerText = desc;
+            document.getElementById('m-img').src = img;
+            const m = document.getElementById('projectModal');
+            m.classList.remove('hidden');
+            setTimeout(() => { m.classList.remove('opacity-0'); document.getElementById('modalBox').classList.remove('scale-95'); }, 10);
+        }
+        function closeModal() {
+            const m = document.getElementById('projectModal');
+            m.classList.add('opacity-0'); document.getElementById('modalBox').classList.add('scale-95');
+            setTimeout(() => { m.classList.add('hidden'); }, 300);
+        }
+    </script>
+</body>
+</html>
